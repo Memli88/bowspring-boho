@@ -1,0 +1,18 @@
+{
+  "name": "Bowspring Boho Flow",
+  "short_name": "Bowspring",
+  "description": "برنامه بواسپرینگ فول بادی فلو الهام گرفته از سبک بوهو بیوتیفول",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080c19",
+  "theme_color": "#080c19",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
